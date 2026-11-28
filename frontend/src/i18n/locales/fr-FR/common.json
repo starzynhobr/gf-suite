@@ -1,0 +1,156 @@
+{
+  "action": {
+    "close": "Fermer"
+  },
+  "app": {
+    "noBridgeTitle": "Ouvrez-la depuis l'application",
+    "noBridgeBody": "Cette interface a besoin de STZ GF Suite (python -m gf_suite --dev) pour lire les données du jeu."
+  },
+  "nav": {
+    "tools": "Outils",
+    "soon": "Bientôt",
+    "soonTag": "bientôt",
+    "disabled": "Outil temporairement désactivé",
+    "disabledBody": "Cet outil a été désactivé le temps de corriger un problème. Il reviendra tout seul, sans mise à jour."
+  },
+  "tools": {
+    "craft": "Crafter Collection"
+  },
+  "about": {
+    "byline": "{{name}} {{version}} · créé par {{author}}",
+    "tagline": "Outils et projets indépendants. Cette suite en fait partie.",
+    "visit": "Visiter stzlabs.com",
+    "anonymous": "Anonyme",
+    "helpers": "Ils ont aidé à la construire",
+    "people_one": "personne a aidé",
+    "people_other": "personnes ont aidé",
+    "contributions_one": "contribution",
+    "contributions_other": "contributions",
+    "contributionsCount_one": "{{count}} contribution",
+    "contributionsCount_other": "{{count}} contributions",
+    "view": {
+      "people": "Personnes",
+      "versions": "Par version"
+    },
+    "cta": "Une idée ou un bug ? Dites-le sur Discord — ceux qui aident apparaissent ici.",
+    "empty": "Personne pour l'instant. Soyez le premier !",
+    "since": "depuis {{version}}",
+    "earlier": "Versions précédentes",
+    "tag": {
+      "ideas": "Idées",
+      "qa": "Tests / QA",
+      "data": "Données du jeu",
+      "design": "Design",
+      "code": "Code",
+      "translation": "Traduction"
+    }
+  },
+  "settings": {
+    "title": "Réglages",
+    "language": "Langue",
+    "theme": "Thème",
+    "themes": {
+      "dark": "Sombre",
+      "light": "Clair",
+      "violet": "Violet",
+      "pink": "Rose",
+      "crimson": "Rouge et noir"
+    },
+    "beta": "Recevoir les versions bêta",
+    "betaHint": "Les nouveautés en avant-première, avec plus de risques de bugs.",
+    "autoUpdate": "Chercher les mises à jour au démarrage",
+    "channel": {
+      "beta": "canal bêta",
+      "stable": "canal stable"
+    }
+  },
+  "updates": {
+    "checkNow": "Chercher les mises à jour",
+    "releaseNotes": "Notes de version",
+    "whatsNew": "Nouveautés de cette version",
+    "latest": "Vous avez déjà la dernière version ({{version}}).",
+    "error": "Impossible de chercher les mises à jour.",
+    "available": "Version {{version}} disponible",
+    "skip": "Ignorer cette version",
+    "later": "Plus tard",
+    "installing": "Installation…",
+    "install": "Mettre à jour",
+    "openPage": "Ouvrir la page de la version",
+    "fromTo": "{{current}} → {{version}}",
+    "unverified": "sans vérification SHA-256"
+  },
+  "notes": {
+    "new": "Nouveau",
+    "improved": "Amélioré",
+    "fixed": "Corrigé"
+  },
+  "notices": {
+    "minVersion": "Cette version n'est plus prise en charge. Mettez à jour vers la {{version}} ou plus récente.",
+    "more": "En savoir plus"
+  },
+  "quality": {
+    "0": "Commun",
+    "1": "Blanc",
+    "2": "Vert",
+    "3": "Bleu",
+    "4": "Orange",
+    "5": "Jaune",
+    "6": "Violet",
+    "7": "Rouge"
+  },
+  "itemType": {
+    "1": "Tête",
+    "2": "Armure",
+    "3": "Pantalon",
+    "4": "Gants",
+    "5": "Bottes",
+    "6": "Accessoire",
+    "7": "Épée",
+    "8": "Épée à deux mains",
+    "9": "Marteau",
+    "10": "Marteau à deux mains",
+    "11": "Hache",
+    "12": "Hache à deux mains",
+    "13": "Arc",
+    "14": "Arme à feu",
+    "15": "Talisman",
+    "16": "Bâton",
+    "17": "Bouclier",
+    "18": "Main secondaire",
+    "23": "Matériau",
+    "54": "Mecha",
+    "55": "Mecha à deux mains",
+    "56": "Canon",
+    "59": "Katana",
+    "60": "Clé",
+    "other": "Type {{id}}"
+  },
+  "stat": {
+    "pdef": "Défense physique",
+    "mdef": "Défense magique",
+    "str": "FOR",
+    "vit": "VIT",
+    "int": "INT",
+    "wil": "VOL",
+    "agi": "AGI",
+    "durability": "Durabilité max. : {{value}}/{{value}}",
+    "level": "Niveau requis : {{value}}"
+  },
+  "item": {
+    "recipes_one": "{{count}} recette",
+    "recipes_other": "{{count}} recettes",
+    "usedIn_one": "utilisé dans {{count}} recette",
+    "usedIn_other": "utilisé dans {{count}} recettes"
+  },
+  "number": {
+    "less": "Diminuer",
+    "more": "Augmenter"
+  },
+  "data": {
+    "loading": "Chargement des données du jeu…",
+    "missingTitle": "Données du jeu introuvables",
+    "missingBody": "Le pack de données de la suite est absent ou endommagé. Réinstallez la suite ou patientez : elle télécharge un nouveau pack toute seule une fois en ligne.",
+    "downloading": "Téléchargement des données du jeu {{version}}…",
+    "updated": "Données du jeu mises à jour ({{version}})."
+  }
+}

@@ -80,6 +80,7 @@ def game_dir(tmp_path: Path) -> Path:
     from PIL import Image
 
     Image.new("RGBA", (32, 32), (255, 0, 0, 255)).save(icons / "A10949.dds", "PNG")
+    (tmp_path / "Launcher.ini").write_text("[Config]\nLanguage=pt\n", encoding="utf-8")
     return tmp_path
 
 

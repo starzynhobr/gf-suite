@@ -10,6 +10,8 @@ import commonEn from './locales/en-US/common.json'
 import craftEn from './locales/en-US/craft.json'
 import commonEs from './locales/es-ES/common.json'
 import craftEs from './locales/es-ES/craft.json'
+import commonFr from './locales/fr-FR/common.json'
+import craftFr from './locales/fr-FR/craft.json'
 import commonPt from './locales/pt-BR/common.json'
 import craftPt from './locales/pt-BR/craft.json'
 
@@ -17,12 +19,14 @@ export const LANGUAGES = [
   { code: 'pt-BR', label: 'Português (Brasil)' },
   { code: 'en-US', label: 'English' },
   { code: 'es-ES', label: 'Español' },
+  { code: 'fr-FR', label: 'Français' },
 ] as const
 
 export const RESOURCES = {
   'pt-BR': { common: commonPt, craft: craftPt },
   'en-US': { common: commonEn, craft: craftEn },
   'es-ES': { common: commonEs, craft: craftEs },
+  'fr-FR': { common: commonFr, craft: craftFr },
 }
 
 void i18n.use(initReactI18next).init({

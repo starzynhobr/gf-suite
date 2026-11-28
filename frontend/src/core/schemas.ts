@@ -92,6 +92,7 @@ export const DataStatusSchema = z.object({
   ready: z.boolean(),
   version: z.string().nullable(),
   source: z.string().optional(),
+  languages: z.array(z.string()).optional(),
   items: z.number().optional(),
   recipes: z.number().optional(),
   craftable: z.number().optional(),

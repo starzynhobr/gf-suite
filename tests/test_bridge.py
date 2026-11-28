@@ -51,7 +51,7 @@ def test_item_details_and_icons(pack_dir):
     icons = bridge.invoke("game", "icons", [[17576, RUGIDO]])["data"]
     assert icons == {"17576": None, str(RUGIDO): [0, 0, 0]}  # só o Rugido tem .dds no cliente falso
     sheet = bridge.invoke("game", "sheet", [0])["data"]
-    assert sheet.startswith("data:image/webp;base64,")
+    assert sheet.startswith("file:///") and sheet.endswith("icons-00.webp")  # app: arquivo local, sem base64
 
 
 def test_manifest_can_disable_tool(pack_dir):

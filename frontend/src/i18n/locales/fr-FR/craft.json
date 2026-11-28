@@ -1,0 +1,67 @@
+{
+  "catalog": {
+    "search": "Chercher un équipement",
+    "searchPlaceholder": "Nom ou ID de l'objet",
+    "quality": "Qualité",
+    "slot": "Emplacement",
+    "class": "Classe",
+    "allClasses": "Toutes les classes",
+    "level": "Niveau",
+    "levelMin": "Niveau minimum",
+    "levelMax": "Niveau maximum",
+    "count_one": "{{count}} objet · cliquez pour ajouter",
+    "count_other": "{{count}} objets · cliquez pour ajouter",
+    "sort": "Trier",
+    "sortLevel": "Niveau",
+    "sortQuality": "Qualité",
+    "sortName": "Nom"
+  },
+  "slot": {
+    "head": "Tête",
+    "body": "Armure",
+    "legs": "Pantalon",
+    "hands": "Gants",
+    "feet": "Bottes",
+    "weapon": "Arme",
+    "offhand": "Bouclier",
+    "accessory": "Accessoire"
+  },
+  "list": {
+    "title": "Liste de craft",
+    "clear": "Vider",
+    "empty": "Cliquez sur les objets du catalogue pour composer votre liste.",
+    "more": "Augmenter la quantité",
+    "less": "Diminuer la quantité",
+    "remove": "Retirer de la liste",
+    "quantity": "Quantité"
+  },
+  "recipe": {
+    "title": "Recette complète",
+    "legendCraft": "à fabriquer",
+    "noRecipe": "Cet objet n'a pas de recette de sprite.",
+    "emptyTitle": "Aucun objet sélectionné",
+    "emptyBody": "Choisissez un objet de la liste pour voir toute sa recette, jusqu'aux matériaux de base.",
+    "collapse": "Replier",
+    "expand": "Déplier",
+    "asBase": "Je vais acheter/farmer cet objet tout prêt : il passe dans les matériaux et sa recette est masquée",
+    "asBaseUndo": "Cliquez pour fabriquer de nouveau cet objet",
+    "switch": "Changer de recette",
+    "option": "recette {{index}}/{{total}}"
+  },
+  "materials": {
+    "title": "Matériaux au total",
+    "gathered": "{{percent}} % réunis",
+    "onlyMissing": "Afficher seulement ce qui manque",
+    "allDone": "Vous avez déjà tout !",
+    "empty": "Les matériaux apparaissent ici quand vous ajoutez des objets.",
+    "ownedOf": "Combien de {{name}} j'ai",
+    "missing": "manque {{value}}",
+    "hint": "Nombre sur l'icône = quantité nécessaire · champ = quantité possédée.",
+    "intermediates": "Déjà fabriqué",
+    "intermediatesHint": "Vous avez l'un de ces objets ? Indiquez-le et son arbre sort du calcul.",
+    "order": "Ordre de fabrication",
+    "crafts": "fabrications",
+    "copy": "Copier ce qui manque",
+    "copied": "Liste copiée."
+  }
+}

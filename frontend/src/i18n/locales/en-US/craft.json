@@ -43,7 +43,7 @@
     "emptyBody": "Pick an item from the list to see its whole recipe, down to the base materials.",
     "collapse": "Collapse",
     "expand": "Expand",
-    "asBase": "Treat as material (I'll buy or farm it)",
+    "asBase": "I'll buy/farm this item ready-made: it joins the materials list and its recipe is hidden",
     "asBaseUndo": "Click to craft this item again",
     "switch": "Switch recipe",
     "option": "recipe {{index}}/{{total}}"

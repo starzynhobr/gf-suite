@@ -1,4 +1,4 @@
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
+import { QueryClientProvider } from '@tanstack/react-query'
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { HashRouter, Navigate, Route, Routes } from 'react-router'
@@ -7,6 +7,7 @@ import { TooltipProvider } from '@/components/ui/overlay'
 import { api } from '../core/api'
 import { isDisabled, useApp } from '../core/appStore'
 import { waitForBridge } from '../core/bridge'
+import { queryClient } from '../core/queryClient'
 import { DataGate, DataUpdates } from '../shell/DataGate'
 import { Notices } from '../shell/Notices'
 import { TopBar } from '../shell/TopBar'
@@ -15,9 +16,6 @@ import { DEFAULT_TOOL, TOOLS } from '../tools/registry'
 import type { ToolDefinition } from '../tools/types'
 import { EmptyState } from '../ui/controls'
 
-const queryClient = new QueryClient({
-  defaultOptions: { queries: { retry: 1, refetchOnWindowFocus: false } },
-})
 
 export default function App() {
   const { t } = useTranslation()

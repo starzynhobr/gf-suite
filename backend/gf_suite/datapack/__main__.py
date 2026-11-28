@@ -26,14 +26,24 @@ def main(argv: list[str] | None = None) -> int:
     exp.add_argument("--out", type=Path, default=BUNDLED)
     exp.add_argument("--version")
     exp.add_argument("--source", default="Grand Fantasia Violet")
+    exp.add_argument("--lang", default="auto", help="pt-BR, en-US, es-ES, fr-FR ou auto (idioma do launcher)")
+    lang = sub.add_parser("add-language")
+    lang.add_argument("--game", type=Path, required=True)
+    lang.add_argument("--pack", type=Path, default=BUNDLED)
+    lang.add_argument("--lang", default="auto")
     zp = sub.add_parser("zip")
     zp.add_argument("--pack", type=Path, default=BUNDLED)
     zp.add_argument("--out", type=Path)
     args = parser.parse_args(argv)
 
     if args.command == "export":
-        info = exporter.export(args.game, args.out, args.version, args.source)
-        print(f"Pacote {info.version} em {args.out}: {info.counts.model_dump()}")
+        info = exporter.export(args.game, args.out, args.version, args.source, args.lang)
+        print(f"Pacote {info.version} em {args.out}: {info.counts.model_dump()} · idiomas {info.languages}")
+        return 0
+
+    if args.command == "add-language":
+        info = exporter.add_language(args.game, args.pack, args.lang)
+        print(f"Pacote {info.version} em {args.pack} · idiomas {info.languages}")
         return 0
 
     info = verify(args.pack)

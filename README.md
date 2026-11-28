@@ -15,7 +15,16 @@ cd frontend; npm install; cd ..
 .\.venv\Scripts\python.exe -m gf_suite.datapack export --game "C:\Violet Games\Grand Fantasia Violet"
 ```
 
-O último comando gera o pacote de dados em `backend/gf_suite/assets/datapack`. Ele não vai para o git e só precisa ser gerado de novo quando o jogo atualizar.
+O último comando gera o pacote de dados em `backend/gf_suite/assets/datapack`, com os textos no idioma configurado no launcher. O pacote não vai para o git e só precisa ser gerado de novo quando o jogo atualizar.
+
+### Idiomas dos itens
+
+Nomes, descrições e classes vêm do cliente, e o launcher troca `data/Translate` inteiro ao mudar de idioma. Para cada idioma (pt, en, es, fr):
+
+1. No launcher, troque o idioma e clique em atualizar.
+2. Rode `.\.venv\Scripts\python.exe -m gf_suite.datapack add-language --game "C:\Violet Games\Grand Fantasia Violet"`.
+
+O idioma é lido do `Launcher.ini`, e só os textos são acrescentados: ícones e receitas não são refeitos. A suíte mostra os itens no idioma da interface e, quando falta algum texto, cai para o português e depois para o inglês.
 
 | Comando | O que faz |
 | --- | --- |

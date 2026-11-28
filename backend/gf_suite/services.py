@@ -29,7 +29,7 @@ class Services:
         self.dev = dev
         self.offline = offline
         chosen = pack if pack is not None else (found[0] if (found := packs.best()) else None)
-        self.game = GameData(chosen)
+        self.game = GameData(chosen, self.language())
         self.window: Any = None
         self._emit: Emitter = lambda event, payload: None
         self._manifest = remote_manifest.EMPTY

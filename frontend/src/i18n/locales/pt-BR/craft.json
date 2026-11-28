@@ -43,7 +43,7 @@
     "emptyBody": "Escolha um item da lista para ver a receita inteira, até os materiais base.",
     "collapse": "Recolher",
     "expand": "Expandir",
-    "asBase": "Tratar como material (vou comprar ou farmar)",
+    "asBase": "Vou comprar/farmar este item pronto: entra na lista de materiais e a receita dele some",
     "asBaseUndo": "Clique para voltar a fabricar este item",
     "switch": "Trocar receita",
     "option": "receita {{index}}/{{total}}"

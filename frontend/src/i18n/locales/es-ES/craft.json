@@ -43,7 +43,7 @@
     "emptyBody": "Elige un objeto de la lista para ver toda su receta, hasta los materiales base.",
     "collapse": "Contraer",
     "expand": "Expandir",
-    "asBase": "Tratar como material (lo compraré o farmearé)",
+    "asBase": "Compraré/farmearé este objeto ya hecho: entra en la lista de materiales y su receta se oculta",
     "asBaseUndo": "Haz clic para volver a fabricar este objeto",
     "switch": "Cambiar receta",
     "option": "receta {{index}}/{{total}}"

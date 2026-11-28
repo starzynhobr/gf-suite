@@ -4,6 +4,8 @@ import { api } from './api'
 import type { AppInfo, AppSettings } from './types'
 import { applyTheme } from '../theme/theme'
 import { changeLanguage } from '../i18n'
+import { clearItemCache } from '../game/itemCache'
+import { queryClient } from './queryClient'
 
 interface AppState {
   info: AppInfo | null
@@ -32,6 +34,11 @@ export const useApp = create<AppState>((set, get) => ({
     set({ info: { ...current, settings: optimistic } })
     const saved = await api.app.setSettings(patch)
     set((state) => (state.info ? { info: { ...state.info, settings: saved } } : state))
+    if (patch.language && patch.language !== current.settings.language) {
+      // Nomes, descrições e classes vêm do pacote no idioma escolhido: recarrega tudo.
+      clearItemCache()
+      await queryClient.invalidateQueries()
+    }
   },
 }))
 

@@ -47,9 +47,11 @@ frontend/src/                React 19 + TypeScript + Tailwind v4
 
 | Arquivo | Conteúdo |
 | --- | --- |
-| `gamedata.sqlite` | `items`, `recipes` (ingredientes em JSON), `classes`, `icons` (nome → folha, coluna, linha) |
+| `gamedata.sqlite` | `items`, `recipes` (ingredientes em JSON), `classes`, `icons` (nome → folha, coluna, linha) e os textos por idioma: `item_texts` e `class_texts` (`lang`, `id`, …) |
 | `icons-NN.webp` | folhas de 32×32 ícones 32 px, sem perda. Os do craft ficam primeiro |
-| `pack.json` | versão `AAAA.MM.DD`, contagens e SHA-256 de cada arquivo |
+| `pack.json` | versão `AAAA.MM.DD[.n]`, idiomas, contagens e SHA-256 de cada arquivo |
+
+Os textos seguem o idioma da interface (`GameData.set_language`), com volta para pt-BR e depois en-US. `add-language` acrescenta um idioma e sobe a versão (`.1`, `.2`…), para o pacote novo ser baixado. Na janela do app, as folhas de ícones vão para o front como `file://` (o navegador lê do disco, sem passar pela ponte). Só em dev (página por http) elas vão como data URL.
 
 Vale o pacote íntegro de versão mais nova. O pacote baixado é extraído à parte, conferido por inteiro e só então ativado (os dois últimos ficam guardados).
 

@@ -93,8 +93,9 @@ class GameApi:
         return result
 
     def sheet(self, index: int) -> str | None:
-        """Folha de ícones como data URL (o front guarda e recorta com CSS)."""
-        return self._s.game.icons().sheet(int(index))
+        """URL da folha de ícones (o front recorta com CSS). Na janela do app é o arquivo local
+        (file://, sem passar pela ponte); em dev, página por http, vai como data URL."""
+        return self._s.game.icons().sheet(int(index), inline=self._s.dev)
 
     def search(self, query: str, limit: int = 50) -> list:
         data = self._s.game.snapshot()

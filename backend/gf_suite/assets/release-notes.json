@@ -4,20 +4,38 @@
   "notes": {
     "pt-BR": {
       "new": [
-        ["Calculadora de craft.", "Escolha equipamentos, veja a receita completa até os materiais base e quanto falta de cada um."],
-        ["Filtros por classe, nível, parte e qualidade.", "Tudo lido dos arquivos do seu cliente do jogo."]
+        ["Crafter Collection.", "Escolha equipamentos e veja a receita completa até os materiais base, com quanto falta de cada um e a ordem de fabricação."],
+        ["Filtros por classe, nível, parte e qualidade.", "Busca por nome ou ID, com tooltip do item igual ao do jogo."],
+        ["Já tenho e vou comprar.", "Informe o que já tem, até itens intermediários, ou marque um item para comprar ou farmar: a árvore dele sai da conta."],
+        ["Funciona sem o jogo instalado.", "Itens, receitas e ícones vêm embutidos e se atualizam sozinhos quando o jogo muda. Textos em português, inglês, espanhol e francês."],
+        ["Temas.", "Escuro, Claro, Violeta, Rosa e Vermelho e preto."]
       ]
     },
     "en-US": {
       "new": [
-        ["Craft calculator.", "Pick equipment, see the full recipe down to the base materials and how much of each is missing."],
-        ["Filters by class, level, slot and quality.", "Everything read from your game client files."]
+        ["Crafter Collection.", "Pick equipment and see the full recipe down to the base materials, with how much of each is missing and the crafting order."],
+        ["Filters by class, level, slot and quality.", "Search by name or ID, with an item tooltip just like the game's."],
+        ["Already have it, or will buy it.", "Enter what you own, even intermediate items, or mark an item to buy or farm: its tree drops out of the count."],
+        ["Works without the game installed.", "Items, recipes and icons are built in and update by themselves when the game changes. Texts in Portuguese, English, Spanish and French."],
+        ["Themes.", "Dark, Light, Violet, Pink and Red & black."]
       ]
     },
     "es-ES": {
       "new": [
-        ["Calculadora de crafteo.", "Elige equipos, mira la receta completa hasta los materiales base y cuánto falta de cada uno."],
-        ["Filtros por clase, nivel, parte y calidad.", "Todo leído de los archivos de tu cliente del juego."]
+        ["Crafter Collection.", "Elige equipos y mira la receta completa hasta los materiales base, con cuánto falta de cada uno y el orden de fabricación."],
+        ["Filtros por clase, nivel, parte y calidad.", "Búsqueda por nombre o ID, con el tooltip del objeto igual al del juego."],
+        ["Ya lo tengo o lo voy a comprar.", "Indica lo que tienes, incluso objetos intermedios, o marca un objeto para comprar o farmear: su árbol sale de la cuenta."],
+        ["Funciona sin el juego instalado.", "Objetos, recetas e iconos vienen incluidos y se actualizan solos cuando el juego cambia. Textos en portugués, inglés, español y francés."],
+        ["Temas.", "Oscuro, Claro, Violeta, Rosa y Rojo y negro."]
+      ]
+    },
+    "fr-FR": {
+      "new": [
+        ["Crafter Collection.", "Choisissez des équipements et voyez la recette complète jusqu'aux matériaux de base, avec ce qui manque et l'ordre de fabrication."],
+        ["Filtres par classe, niveau, emplacement et qualité.", "Recherche par nom ou ID, avec une infobulle d'objet comme dans le jeu."],
+        ["Je l'ai déjà ou je vais l'acheter.", "Indiquez ce que vous possédez, même des objets intermédiaires, ou marquez un objet à acheter ou farmer : son arbre sort du calcul."],
+        ["Fonctionne sans le jeu installé.", "Objets, recettes et icônes sont inclus et se mettent à jour tout seuls quand le jeu change. Textes en portugais, anglais, espagnol et français."],
+        ["Thèmes.", "Sombre, Clair, Violet, Rose et Rouge et noir."]
       ]
     }
   }

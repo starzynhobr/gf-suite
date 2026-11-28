@@ -25,6 +25,7 @@ class PackInfo(BaseModel):
     version: str  # data do export, ex. "2026.11.28" (ordena como versão)
     created: str
     source: str = ""  # de onde veio (ex. "Grand Fantasia Violet — cliente local")
+    languages: list[str] = []  # idiomas dos textos (nomes, descrições, classes)
     counts: PackCounts = PackCounts()
     files: dict[str, str]  # nome → sha256
 

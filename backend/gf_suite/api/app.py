@@ -10,7 +10,7 @@ from ..core.links import allowed_link
 from ..meta import APP_NAME, AUTHOR, DISCORD_URL, GITHUB_URL, SITE_URL
 from ..services import Services
 
-LANGUAGES = ("pt-BR", "en-US", "es-ES")
+LANGUAGES = ("pt-BR", "en-US", "es-ES", "fr-FR")
 THEMES = ("dark", "light", "violet", "pink", "crimson")
 
 
@@ -60,6 +60,8 @@ class AppApi:
             clean["auto_update_check"] = patch["auto_update_check"]
         if clean:
             self._s.settings.update(clean)
+        if "language" in clean:
+            self._s.game.set_language(clean["language"])  # itens e classes no novo idioma
         return self.info()["settings"]
 
     def open_url(self, url: str) -> bool:

@@ -9,7 +9,7 @@ lido por ``loader``. Vai embutido no instalador e é atualizado pelo manifesto r
 (``datapack`` em app-manifest.json → zip anexado a uma release), sem lançar versão.
 """
 
-PACK_SCHEMA = 1
+PACK_SCHEMA = 2  # 2: textos por idioma (item_texts, class_texts)
 DB_NAME = "gamedata.sqlite"
 INFO_NAME = "pack.json"
 ICON_SIZE = 32

@@ -32,9 +32,10 @@ class Snapshot:
 
 
 class GameData:
-    def __init__(self, pack_dir: Path | None) -> None:
+    def __init__(self, pack_dir: Path | None, language: str = "pt-BR") -> None:
         self._lock = threading.Lock()
         self._pack_dir = pack_dir
+        self._language = language
         self._snapshot: Snapshot | None = None
         self._icons: IconSheets | None = None
         self._info: PackInfo | None = None
@@ -50,6 +51,13 @@ class GameData:
             self._icons = None
             self._info = None
 
+    def set_language(self, language: str) -> None:
+        """Nomes, descrições e classes no idioma da interface (com volta para pt-BR)."""
+        with self._lock:
+            if language != self._language:
+                self._language = language
+                self._snapshot = None
+
     def info(self) -> PackInfo | None:
         with self._lock:
             if self._info is None and self._pack_dir is not None:
@@ -61,7 +69,7 @@ class GameData:
             if self._pack_dir is None:
                 raise GameDataError("datapack_missing")
             if self._snapshot is None:
-                items, recipes, classes = load_tables(self._pack_dir)
+                items, recipes, classes = load_tables(self._pack_dir, self._language)
                 self._snapshot = Snapshot(
                     items=items,
                     recipes=recipes,
@@ -83,4 +91,4 @@ class GameData:
         info = self.info() if self._pack_dir is not None else None
         if info is None:
             return {"ready": False, "version": None}
-        return {"ready": True, "version": info.version, "source": info.source, **info.counts.model_dump()}
+        return {"ready": True, "version": info.version, "source": info.source, "languages": info.languages, **info.counts.model_dump()}

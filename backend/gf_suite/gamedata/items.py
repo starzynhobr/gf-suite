@@ -59,7 +59,7 @@ class Item:
         return self.type in EQUIP_TYPES
 
 
-def _names(game_dir: Path) -> dict[int, list[str]]:
+def load_names(game_dir: Path) -> dict[int, list[str]]:
     names: dict[int, list[str]] = {}
     for file_name in ("T_ItemMall.ini", "T_Item.ini"):  # T_Item por último: vale sobre o Mall
         path = game_dir / TRANSLATE_DIR / file_name
@@ -69,7 +69,7 @@ def _names(game_dir: Path) -> dict[int, list[str]]:
 
 
 def load(game_dir: Path) -> dict[int, Item]:
-    names = _names(game_dir)
+    names = load_names(game_dir)
     items: dict[int, Item] = {}
     for file_name in ("C_ItemMall.ini", "C_Item.ini"):
         path = game_dir / DB_DIR / file_name

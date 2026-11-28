@@ -40,3 +40,20 @@ def resolve(saved: str | None) -> Path | None:
     if saved and is_game_dir(saved):
         return Path(saved)
     return detect()
+
+
+# Launcher.ini [Config] Language → idioma da suíte
+LAUNCHER_LANGUAGES = {"pt": "pt-BR", "en": "en-US", "es": "es-ES", "fr": "fr-FR"}
+
+
+def client_language(game_dir: Path | str) -> str | None:
+    """Idioma dos textos do cliente (o launcher troca data/Translate inteiro ao mudar)."""
+    import configparser
+
+    parser = configparser.ConfigParser(interpolation=None)
+    try:
+        parser.read(Path(game_dir) / "Launcher.ini", encoding="utf-8-sig")
+    except (OSError, configparser.Error):
+        return None
+    code = parser.get("Config", "Language", fallback="").strip().lower()
+    return LAUNCHER_LANGUAGES.get(code)
