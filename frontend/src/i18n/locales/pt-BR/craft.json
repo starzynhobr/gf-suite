@@ -1,0 +1,67 @@
+{
+  "catalog": {
+    "search": "Buscar equipamento",
+    "searchPlaceholder": "Nome ou ID do item",
+    "quality": "Qualidade",
+    "slot": "Parte",
+    "class": "Classe",
+    "allClasses": "Todas as classes",
+    "level": "Nível",
+    "levelMin": "Nível mínimo",
+    "levelMax": "Nível máximo",
+    "count_one": "{{count}} item · clique para adicionar",
+    "count_other": "{{count}} itens · clique para adicionar",
+    "sort": "Ordenar",
+    "sortLevel": "Nível",
+    "sortQuality": "Qualidade",
+    "sortName": "Nome"
+  },
+  "slot": {
+    "head": "Cabeça",
+    "body": "Armadura",
+    "legs": "Calças",
+    "hands": "Luvas",
+    "feet": "Botas",
+    "weapon": "Arma",
+    "offhand": "Escudo",
+    "accessory": "Acessório"
+  },
+  "list": {
+    "title": "Lista de craft",
+    "clear": "Limpar",
+    "empty": "Clique nos itens do catálogo para montar sua lista.",
+    "more": "Aumentar quantidade",
+    "less": "Diminuir quantidade",
+    "remove": "Remover da lista",
+    "quantity": "Quantidade"
+  },
+  "recipe": {
+    "title": "Receita completa",
+    "legendCraft": "precisa fabricar",
+    "noRecipe": "Este item não tem receita no sprite.",
+    "emptyTitle": "Nenhum item selecionado",
+    "emptyBody": "Escolha um item da lista para ver a receita inteira, até os materiais base.",
+    "collapse": "Recolher",
+    "expand": "Expandir",
+    "asBase": "Tratar como material (vou comprar ou farmar)",
+    "asBaseUndo": "Clique para voltar a fabricar este item",
+    "switch": "Trocar receita",
+    "option": "receita {{index}}/{{total}}"
+  },
+  "materials": {
+    "title": "Materiais totais",
+    "gathered": "{{percent}}% reunido",
+    "onlyMissing": "Mostrar só o que falta",
+    "allDone": "Você já tem tudo!",
+    "empty": "Os materiais aparecem aqui quando você adicionar itens.",
+    "ownedOf": "Quanto tenho de {{name}}",
+    "missing": "falta {{value}}",
+    "hint": "Número no ícone = quanto precisa · campo = quanto você tem.",
+    "intermediates": "Já tenho pronto",
+    "intermediatesHint": "Tem algum desses itens? Informe e a árvore dele sai da conta.",
+    "order": "Ordem de fabricação",
+    "crafts": "fabricações",
+    "copy": "Copiar o que falta",
+    "copied": "Lista copiada."
+  }
+}

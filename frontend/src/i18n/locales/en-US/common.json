@@ -1,0 +1,156 @@
+{
+  "action": {
+    "close": "Close"
+  },
+  "app": {
+    "noBridgeTitle": "Open it through the app",
+    "noBridgeBody": "This interface needs STZ GF Suite (python -m gf_suite --dev) to read the game data."
+  },
+  "nav": {
+    "tools": "Tools",
+    "soon": "Coming soon",
+    "soonTag": "soon",
+    "disabled": "Tool temporarily disabled",
+    "disabledBody": "This tool was turned off while we fix a problem. It comes back on its own, no update needed."
+  },
+  "tools": {
+    "craft": "Crafter Collection"
+  },
+  "about": {
+    "byline": "{{name}} {{version}} · made by {{author}}",
+    "tagline": "Independent tools and projects. This suite is one of them.",
+    "visit": "Visit stzlabs.com",
+    "anonymous": "Anonymous",
+    "helpers": "Who helped build it",
+    "people_one": "person helped",
+    "people_other": "people helped",
+    "contributions_one": "contribution",
+    "contributions_other": "contributions",
+    "contributionsCount_one": "{{count}} contribution",
+    "contributionsCount_other": "{{count}} contributions",
+    "view": {
+      "people": "People",
+      "versions": "By version"
+    },
+    "cta": "Got an idea or found a bug? Tell us on Discord — people who help show up here.",
+    "empty": "Nobody here yet. Be the first!",
+    "since": "since {{version}}",
+    "earlier": "Earlier versions",
+    "tag": {
+      "ideas": "Ideas",
+      "qa": "Testing / QA",
+      "data": "Game data",
+      "design": "Design",
+      "code": "Code",
+      "translation": "Translation"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "themes": {
+      "dark": "Dark",
+      "light": "Light",
+      "violet": "Violet",
+      "pink": "Pink",
+      "crimson": "Red & black"
+    },
+    "beta": "Get beta versions",
+    "betaHint": "New features first, with a higher chance of bugs.",
+    "autoUpdate": "Check for updates on start",
+    "channel": {
+      "beta": "beta channel",
+      "stable": "stable channel"
+    }
+  },
+  "updates": {
+    "checkNow": "Check for updates",
+    "releaseNotes": "Release notes",
+    "whatsNew": "What's new in this version",
+    "latest": "You already have the latest version ({{version}}).",
+    "error": "Couldn't check for updates.",
+    "available": "Version {{version}} available",
+    "skip": "Skip this version",
+    "later": "Later",
+    "installing": "Installing…",
+    "install": "Update now",
+    "openPage": "Open release page",
+    "fromTo": "{{current}} → {{version}}",
+    "unverified": "no SHA-256 check"
+  },
+  "notes": {
+    "new": "New",
+    "improved": "Improved",
+    "fixed": "Fixed"
+  },
+  "notices": {
+    "minVersion": "This version is no longer supported. Update to {{version}} or newer.",
+    "more": "Learn more"
+  },
+  "quality": {
+    "0": "Common",
+    "1": "White",
+    "2": "Green",
+    "3": "Blue",
+    "4": "Orange",
+    "5": "Yellow",
+    "6": "Purple",
+    "7": "Red"
+  },
+  "itemType": {
+    "1": "Head",
+    "2": "Armor",
+    "3": "Pants",
+    "4": "Gloves",
+    "5": "Boots",
+    "6": "Accessory",
+    "7": "Sword",
+    "8": "Two-handed sword",
+    "9": "Hammer",
+    "10": "Two-handed hammer",
+    "11": "Axe",
+    "12": "Two-handed axe",
+    "13": "Bow",
+    "14": "Firearm",
+    "15": "Talisman",
+    "16": "Staff",
+    "17": "Shield",
+    "18": "Off-hand",
+    "23": "Material",
+    "54": "Mecha",
+    "55": "Two-handed mecha",
+    "56": "Cannon",
+    "59": "Katana",
+    "60": "Key",
+    "other": "Type {{id}}"
+  },
+  "stat": {
+    "pdef": "Physical Defense",
+    "mdef": "Magic Defense",
+    "str": "STR",
+    "vit": "VIT",
+    "int": "INT",
+    "wil": "WIL",
+    "agi": "AGI",
+    "durability": "Max Durability: {{value}}/{{value}}",
+    "level": "Required Level: {{value}}"
+  },
+  "item": {
+    "recipes_one": "{{count}} recipe",
+    "recipes_other": "{{count}} recipes",
+    "usedIn_one": "used in {{count}} recipe",
+    "usedIn_other": "used in {{count}} recipes"
+  },
+  "number": {
+    "less": "Decrease",
+    "more": "Increase"
+  },
+  "data": {
+    "loading": "Loading game data…",
+    "missingTitle": "Game data not found",
+    "missingBody": "The suite's data pack is missing or corrupted. Reinstall the suite or wait: it downloads a new pack by itself when online.",
+    "downloading": "Downloading game data {{version}}…",
+    "updated": "Game data updated ({{version}})."
+  }
+}

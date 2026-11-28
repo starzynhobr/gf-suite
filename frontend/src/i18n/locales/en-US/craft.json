@@ -1,0 +1,67 @@
+{
+  "catalog": {
+    "search": "Search equipment",
+    "searchPlaceholder": "Item name or ID",
+    "quality": "Quality",
+    "slot": "Slot",
+    "class": "Class",
+    "allClasses": "All classes",
+    "level": "Level",
+    "levelMin": "Minimum level",
+    "levelMax": "Maximum level",
+    "count_one": "{{count}} item · click to add",
+    "count_other": "{{count}} items · click to add",
+    "sort": "Sort",
+    "sortLevel": "Level",
+    "sortQuality": "Quality",
+    "sortName": "Name"
+  },
+  "slot": {
+    "head": "Head",
+    "body": "Armor",
+    "legs": "Pants",
+    "hands": "Gloves",
+    "feet": "Boots",
+    "weapon": "Weapon",
+    "offhand": "Shield",
+    "accessory": "Accessory"
+  },
+  "list": {
+    "title": "Craft list",
+    "clear": "Clear",
+    "empty": "Click items in the catalog to build your list.",
+    "more": "Increase quantity",
+    "less": "Decrease quantity",
+    "remove": "Remove from list",
+    "quantity": "Quantity"
+  },
+  "recipe": {
+    "title": "Full recipe",
+    "legendCraft": "needs crafting",
+    "noRecipe": "This item has no sprite recipe.",
+    "emptyTitle": "No item selected",
+    "emptyBody": "Pick an item from the list to see its whole recipe, down to the base materials.",
+    "collapse": "Collapse",
+    "expand": "Expand",
+    "asBase": "Treat as material (I'll buy or farm it)",
+    "asBaseUndo": "Click to craft this item again",
+    "switch": "Switch recipe",
+    "option": "recipe {{index}}/{{total}}"
+  },
+  "materials": {
+    "title": "Total materials",
+    "gathered": "{{percent}}% gathered",
+    "onlyMissing": "Show only what's missing",
+    "allDone": "You already have everything!",
+    "empty": "Materials show up here once you add items.",
+    "ownedOf": "How many {{name}} I have",
+    "missing": "{{value}} missing",
+    "hint": "Number on the icon = how many you need · field = how many you have.",
+    "intermediates": "Already crafted",
+    "intermediatesHint": "Have any of these? Enter it and its tree drops out of the count.",
+    "order": "Crafting order",
+    "crafts": "crafts",
+    "copy": "Copy what's missing",
+    "copied": "List copied."
+  }
+}

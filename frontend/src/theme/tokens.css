@@ -1,0 +1,195 @@
+/*
+ * Tokens de tema. Regra: componentes NUNCA usam cor literal; só estas variáveis
+ * (pelas classes do Tailwind: bg-surface, text-muted, border-line, text-q7…).
+ * Um tema novo = um bloco [data-theme="nome"] redefinindo as variáveis abaixo
+ * e o nome em backend/gf_suite/api/app.py (THEMES) + i18n (settings.theme.*).
+ */
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0b0f16;
+  --chrome: #0e131c;
+  --surface: #111827;
+  --surface-2: #152033;
+  --raised: #1a2333;
+  --raised-hover: #212c40;
+  --selected: #263246;
+  --line: #2a364b;
+  --line-soft: #1f2a3c;
+  --text: #f5f7fb;
+  --text-2: #aeb7c7;
+  --muted: #8692a8;
+  --accent: #8b5cf6;
+  --accent-hover: #9d74f8;
+  --accent-soft: #241d3a;
+  --accent-text: #cbb9ff;
+  --on-accent: #ffffff;
+  --info: #4fa3ff;
+  --success: #3fbf7f;
+  --warning: #f2c94c;
+  --danger: #ff8a80;
+  --tip-bg: #0c0a12;
+  --tip-border: #3a2d52;
+  --tip-corner: #c9a25a;
+  --tip-flavor: #f2d36b;
+  --tip-text: #f5f7fb;
+  --tip-text-2: #aeb7c7;
+  --tip-link: #8cc4ff;
+  --shadow-float: 0 24px 64px rgb(0 0 0 / 0.55), 0 2px 8px rgb(0 0 0 / 0.3);
+  --brand-orange: #ff7a1a;
+
+  /* Qualidade dos itens (coluna 24 do C_Item.ini): 1 branco … 7 vermelho */
+  --q0: #c9ced8;
+  --q1: #e8ebf2;
+  --q2: #5fd38a;
+  --q3: #5aa9ff;
+  --q4: #ff9d42;
+  --q5: #f2c94c;
+  --q6: #c08cff;
+  --q7: #ff4d4d;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f4f5f8;
+  --chrome: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f0f2f6;
+  --raised: #eef0f5;
+  --raised-hover: #e4e7ee;
+  --selected: #e3dcfb;
+  --line: #d4d8e1;
+  --line-soft: #e6e9ef;
+  --text: #141821;
+  --text-2: #3f4757;
+  --muted: #5c6577;
+  --accent: #6d3fe0;
+  --accent-hover: #5b30c9;
+  --accent-soft: #ece6fd;
+  --accent-text: #4b23b0;
+  --on-accent: #ffffff;
+  --info: #1f6fd1;
+  --success: #198754;
+  --warning: #9a6b00;
+  --danger: #c0352b;
+  --tip-bg: #14111c;
+  --tip-border: #3a2d52;
+  --tip-corner: #c9a25a;
+  --tip-flavor: #f2d36b;
+  --shadow-float: 0 18px 48px rgb(20 24 33 / 0.18), 0 2px 6px rgb(20 24 33 / 0.08);
+
+  --q0: #5c6577;
+  --q1: #3f4757;
+  --q2: #178a4a;
+  --q3: #1f6fd1;
+  --q4: #c2620a;
+  --q5: #9a6b00;
+  --q6: #7a3fd6;
+  --q7: #d12a2a;
+}
+
+[data-theme='violet'] {
+  color-scheme: dark;
+  --bg: #0d0a14;
+  --chrome: #120d1c;
+  --surface: #150f22;
+  --surface-2: #1b142c;
+  --raised: #221937;
+  --raised-hover: #2b2045;
+  --selected: #35265a;
+  --line: #34274f;
+  --line-soft: #251c3a;
+  --text: #f6f2ff;
+  --text-2: #c2b6dc;
+  --muted: #9888b8;
+  --accent: #a374ff;
+  --accent-hover: #b58eff;
+  --accent-soft: #2c1f4a;
+  --accent-text: #d9c7ff;
+}
+
+[data-theme='pink'] {
+  color-scheme: dark;
+  --bg: #140a10;
+  --chrome: #1a0d15;
+  --surface: #1f1019;
+  --surface-2: #261420;
+  --raised: #2e1827;
+  --raised-hover: #3a1f32;
+  --selected: #4a2240;
+  --line: #4a2a40;
+  --line-soft: #331c2d;
+  --text: #fff2f8;
+  --text-2: #e3bcd2;
+  --muted: #b98aa6;
+  --accent: #ff5fa8;
+  --accent-hover: #ff7ab8;
+  --accent-soft: #3d1530;
+  --accent-text: #ffb3d6;
+  --on-accent: #1a0710;
+}
+
+[data-theme='crimson'] {
+  color-scheme: dark;
+  --bg: #070707;
+  --chrome: #0c0c0c;
+  --surface: #111111;
+  --surface-2: #171717;
+  --raised: #1d1d1d;
+  --raised-hover: #262626;
+  --selected: #3a1014;
+  --line: #2e2e2e;
+  --line-soft: #1f1f1f;
+  --text: #f6f6f6;
+  --text-2: #c4c4c4;
+  --muted: #8f8f8f;
+  --accent: #e11d2e;
+  --accent-hover: #f0313f;
+  --accent-soft: #2a0a0e;
+  --accent-text: #ff8a93;
+  --on-accent: #ffffff;
+}
+
+/* Tailwind lê as variáveis em tempo de execução: trocar data-theme troca tudo. */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-chrome: var(--chrome);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-raised: var(--raised);
+  --color-raised-hover: var(--raised-hover);
+  --color-selected: var(--selected);
+  --color-line: var(--line);
+  --color-line-soft: var(--line-soft);
+  --color-text: var(--text);
+  --color-text-2: var(--text-2);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-text: var(--accent-text);
+  --color-on-accent: var(--on-accent);
+  --color-info: var(--info);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-tip-bg: var(--tip-bg);
+  --color-tip-border: var(--tip-border);
+  --color-tip-corner: var(--tip-corner);
+  --color-tip-flavor: var(--tip-flavor);
+  --color-tip-text: var(--tip-text);
+  --color-tip-text-2: var(--tip-text-2);
+  --color-tip-link: var(--tip-link);
+  --color-brand-orange: var(--brand-orange);
+  --color-q0: var(--q0);
+  --color-q1: var(--q1);
+  --color-q2: var(--q2);
+  --color-q3: var(--q3);
+  --color-q4: var(--q4);
+  --color-q5: var(--q5);
+  --color-q6: var(--q6);
+  --color-q7: var(--q7);
+  --shadow-float: var(--shadow-float);
+  --font-sans: 'Lexend Variable', 'Segoe UI', system-ui, sans-serif;
+}

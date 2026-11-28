@@ -1,0 +1,24 @@
+{
+  "version": "0.1.0-beta.1",
+  "date": "2026-11-28",
+  "notes": {
+    "pt-BR": {
+      "new": [
+        ["Calculadora de craft.", "Escolha equipamentos, veja a receita completa até os materiais base e quanto falta de cada um."],
+        ["Filtros por classe, nível, parte e qualidade.", "Tudo lido dos arquivos do seu cliente do jogo."]
+      ]
+    },
+    "en-US": {
+      "new": [
+        ["Craft calculator.", "Pick equipment, see the full recipe down to the base materials and how much of each is missing."],
+        ["Filters by class, level, slot and quality.", "Everything read from your game client files."]
+      ]
+    },
+    "es-ES": {
+      "new": [
+        ["Calculadora de crafteo.", "Elige equipos, mira la receta completa hasta los materiales base y cuánto falta de cada uno."],
+        ["Filtros por clase, nivel, parte y calidad.", "Todo leído de los archivos de tu cliente del juego."]
+      ]
+    }
+  }
+}

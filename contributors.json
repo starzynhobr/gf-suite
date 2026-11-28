@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Harlem",
+    "color": "#7C3AED",
+    "tags": ["ideas"],
+    "items": [
+      {
+        "version": "0.1.0",
+        "tool": "craft",
+        "text": {
+          "pt-BR": "Ideia da calculadora de craft: marcar os itens e ver todos os materiais de uma vez",
+          "en-US": "Idea for the craft calculator: pick items and see every material at once",
+          "es-ES": "Idea de la calculadora de crafteo: elegir objetos y ver todos los materiales de una vez"
+        }
+      }
+    ]
+  }
+]

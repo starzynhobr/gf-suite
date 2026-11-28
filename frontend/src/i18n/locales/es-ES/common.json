@@ -1,0 +1,156 @@
+{
+  "action": {
+    "close": "Cerrar"
+  },
+  "app": {
+    "noBridgeTitle": "Ábrelo desde la aplicación",
+    "noBridgeBody": "Esta interfaz necesita STZ GF Suite (python -m gf_suite --dev) para leer los datos del juego."
+  },
+  "nav": {
+    "tools": "Herramientas",
+    "soon": "Próximamente",
+    "soonTag": "pronto",
+    "disabled": "Herramienta desactivada temporalmente",
+    "disabledBody": "Esta herramienta se apagó mientras corregimos un problema. Vuelve sola, sin necesidad de actualizar."
+  },
+  "tools": {
+    "craft": "Crafter Collection"
+  },
+  "about": {
+    "byline": "{{name}} {{version}} · hecho por {{author}}",
+    "tagline": "Herramientas y proyectos independientes. Esta suite es uno de ellos.",
+    "visit": "Visitar stzlabs.com",
+    "anonymous": "Anónimo",
+    "helpers": "Quién ayudó a construirlo",
+    "people_one": "persona ayudó",
+    "people_other": "personas ayudaron",
+    "contributions_one": "contribución",
+    "contributions_other": "contribuciones",
+    "contributionsCount_one": "{{count}} contribución",
+    "contributionsCount_other": "{{count}} contribuciones",
+    "view": {
+      "people": "Personas",
+      "versions": "Por versión"
+    },
+    "cta": "¿Tienes una idea o encontraste un bug? Cuéntalo en Discord — quien ayuda aparece aquí.",
+    "empty": "Nadie por aquí todavía. ¡Sé el primero!",
+    "since": "desde {{version}}",
+    "earlier": "Versiones anteriores",
+    "tag": {
+      "ideas": "Ideas",
+      "qa": "Pruebas / QA",
+      "data": "Datos del juego",
+      "design": "Diseño",
+      "code": "Código",
+      "translation": "Traducción"
+    }
+  },
+  "settings": {
+    "title": "Ajustes",
+    "language": "Idioma",
+    "theme": "Tema",
+    "themes": {
+      "dark": "Oscuro",
+      "light": "Claro",
+      "violet": "Violeta",
+      "pink": "Rosa",
+      "crimson": "Rojo y negro"
+    },
+    "beta": "Recibir versiones beta",
+    "betaHint": "Novedades antes, con más probabilidad de bugs.",
+    "autoUpdate": "Buscar actualizaciones al abrir",
+    "channel": {
+      "beta": "canal beta",
+      "stable": "canal estable"
+    }
+  },
+  "updates": {
+    "checkNow": "Buscar actualizaciones",
+    "releaseNotes": "Notas de la versión",
+    "whatsNew": "Novedades de esta versión",
+    "latest": "Ya tienes la versión más reciente ({{version}}).",
+    "error": "No se pudo buscar actualizaciones.",
+    "available": "Versión {{version}} disponible",
+    "skip": "Omitir esta versión",
+    "later": "Después",
+    "installing": "Instalando…",
+    "install": "Actualizar ahora",
+    "openPage": "Abrir página de la versión",
+    "fromTo": "{{current}} → {{version}}",
+    "unverified": "sin verificación SHA-256"
+  },
+  "notes": {
+    "new": "Nuevo",
+    "improved": "Mejorado",
+    "fixed": "Corregido"
+  },
+  "notices": {
+    "minVersion": "Esta versión ya no tiene soporte. Actualiza a la {{version}} o más reciente.",
+    "more": "Más información"
+  },
+  "quality": {
+    "0": "Común",
+    "1": "Blanco",
+    "2": "Verde",
+    "3": "Azul",
+    "4": "Naranja",
+    "5": "Amarillo",
+    "6": "Morado",
+    "7": "Rojo"
+  },
+  "itemType": {
+    "1": "Cabeza",
+    "2": "Armadura",
+    "3": "Pantalones",
+    "4": "Guantes",
+    "5": "Botas",
+    "6": "Accesorio",
+    "7": "Espada",
+    "8": "Espada a dos manos",
+    "9": "Martillo",
+    "10": "Martillo a dos manos",
+    "11": "Hacha",
+    "12": "Hacha a dos manos",
+    "13": "Arco",
+    "14": "Arma de fuego",
+    "15": "Talismán",
+    "16": "Báculo",
+    "17": "Escudo",
+    "18": "Mano secundaria",
+    "23": "Material",
+    "54": "Mecha",
+    "55": "Mecha a dos manos",
+    "56": "Cañón",
+    "59": "Katana",
+    "60": "Llave",
+    "other": "Tipo {{id}}"
+  },
+  "stat": {
+    "pdef": "Defensa Física",
+    "mdef": "Defensa Mágica",
+    "str": "FUE",
+    "vit": "VIT",
+    "int": "INT",
+    "wil": "VOL",
+    "agi": "AGI",
+    "durability": "Durabilidad Máx.: {{value}}/{{value}}",
+    "level": "Nivel Requerido: {{value}}"
+  },
+  "item": {
+    "recipes_one": "{{count}} receta",
+    "recipes_other": "{{count}} recetas",
+    "usedIn_one": "usado en {{count}} receta",
+    "usedIn_other": "usado en {{count}} recetas"
+  },
+  "number": {
+    "less": "Reducir",
+    "more": "Aumentar"
+  },
+  "data": {
+    "loading": "Cargando datos del juego…",
+    "missingTitle": "Datos del juego no encontrados",
+    "missingBody": "Falta el paquete de datos de la suite o está dañado. Reinstala la suite o espera: descarga un paquete nuevo sola cuando hay internet.",
+    "downloading": "Descargando datos del juego {{version}}…",
+    "updated": "Datos del juego actualizados ({{version}})."
+  }
+}
