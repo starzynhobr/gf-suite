@@ -1,42 +1,142 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "date": "2026-11-28",
   "notes": {
     "pt-BR": {
-      "new": [
-        ["Crafter Collection.", "Escolha equipamentos e veja a receita completa até os materiais base, com quanto falta de cada um e a ordem de fabricação."],
-        ["Filtros por classe, nível, parte e qualidade.", "Busca por nome ou ID, com tooltip do item igual ao do jogo."],
-        ["Já tenho e vou comprar.", "Informe o que já tem, até itens intermediários, ou marque um item para comprar ou farmar: a árvore dele sai da conta."],
-        ["Funciona sem o jogo instalado.", "Itens, receitas e ícones vêm embutidos e se atualizam sozinhos quando o jogo muda. Textos em português, inglês, espanhol e francês."],
-        ["Temas.", "Escuro, Claro, Violeta, Rosa e Vermelho e preto."]
+      "fixed": [
+        [
+          "A suíte volta a abrir depois de instalada.",
+          "Na 0.1.0 o instalador saiu sem a Crafter Collection e o app fechava com erro ao abrir."
+        ]
       ]
     },
     "en-US": {
-      "new": [
-        ["Crafter Collection.", "Pick equipment and see the full recipe down to the base materials, with how much of each is missing and the crafting order."],
-        ["Filters by class, level, slot and quality.", "Search by name or ID, with an item tooltip just like the game's."],
-        ["Already have it, or will buy it.", "Enter what you own, even intermediate items, or mark an item to buy or farm: its tree drops out of the count."],
-        ["Works without the game installed.", "Items, recipes and icons are built in and update by themselves when the game changes. Texts in Portuguese, English, Spanish and French."],
-        ["Themes.", "Dark, Light, Violet, Pink and Red & black."]
+      "fixed": [
+        [
+          "The suite opens again after installing.",
+          "In 0.1.0 the installer shipped without Crafter Collection and the app closed with an error on start."
+        ]
       ]
     },
     "es-ES": {
-      "new": [
-        ["Crafter Collection.", "Elige equipos y mira la receta completa hasta los materiales base, con cuánto falta de cada uno y el orden de fabricación."],
-        ["Filtros por clase, nivel, parte y calidad.", "Búsqueda por nombre o ID, con el tooltip del objeto igual al del juego."],
-        ["Ya lo tengo o lo voy a comprar.", "Indica lo que tienes, incluso objetos intermedios, o marca un objeto para comprar o farmear: su árbol sale de la cuenta."],
-        ["Funciona sin el juego instalado.", "Objetos, recetas e iconos vienen incluidos y se actualizan solos cuando el juego cambia. Textos en portugués, inglés, español y francés."],
-        ["Temas.", "Oscuro, Claro, Violeta, Rosa y Rojo y negro."]
+      "fixed": [
+        [
+          "La suite vuelve a abrir después de instalarla.",
+          "En la 0.1.0 el instalador salió sin Crafter Collection y la app se cerraba con un error al abrir."
+        ]
       ]
     },
     "fr-FR": {
-      "new": [
-        ["Crafter Collection.", "Choisissez des équipements et voyez la recette complète jusqu'aux matériaux de base, avec ce qui manque et l'ordre de fabrication."],
-        ["Filtres par classe, niveau, emplacement et qualité.", "Recherche par nom ou ID, avec une infobulle d'objet comme dans le jeu."],
-        ["Je l'ai déjà ou je vais l'acheter.", "Indiquez ce que vous possédez, même des objets intermédiaires, ou marquez un objet à acheter ou farmer : son arbre sort du calcul."],
-        ["Fonctionne sans le jeu installé.", "Objets, recettes et icônes sont inclus et se mettent à jour tout seuls quand le jeu change. Textes en portugais, anglais, espagnol et français."],
-        ["Thèmes.", "Sombre, Clair, Violet, Rose et Rouge et noir."]
+      "fixed": [
+        [
+          "La suite s'ouvre de nouveau après l'installation.",
+          "En 0.1.0, l'installateur était livré sans Crafter Collection et l'app se fermait avec une erreur au démarrage."
+        ]
       ]
     }
-  }
+  },
+  "history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-11-28",
+      "notes": {
+        "pt-BR": {
+          "new": [
+            [
+              "Crafter Collection.",
+              "Escolha equipamentos e veja a receita completa até os materiais base, com quanto falta de cada um e a ordem de fabricação."
+            ],
+            [
+              "Filtros por classe, nível, parte e qualidade.",
+              "Busca por nome ou ID, com tooltip do item igual ao do jogo."
+            ],
+            [
+              "Já tenho e vou comprar.",
+              "Informe o que já tem, até itens intermediários, ou marque um item para comprar ou farmar: a árvore dele sai da conta."
+            ],
+            [
+              "Funciona sem o jogo instalado.",
+              "Itens, receitas e ícones vêm embutidos e se atualizam sozinhos quando o jogo muda. Textos em português, inglês, espanhol e francês."
+            ],
+            [
+              "Temas.",
+              "Escuro, Claro, Violeta, Rosa e Vermelho e preto."
+            ]
+          ]
+        },
+        "en-US": {
+          "new": [
+            [
+              "Crafter Collection.",
+              "Pick equipment and see the full recipe down to the base materials, with how much of each is missing and the crafting order."
+            ],
+            [
+              "Filters by class, level, slot and quality.",
+              "Search by name or ID, with an item tooltip just like the game's."
+            ],
+            [
+              "Already have it, or will buy it.",
+              "Enter what you own, even intermediate items, or mark an item to buy or farm: its tree drops out of the count."
+            ],
+            [
+              "Works without the game installed.",
+              "Items, recipes and icons are built in and update by themselves when the game changes. Texts in Portuguese, English, Spanish and French."
+            ],
+            [
+              "Themes.",
+              "Dark, Light, Violet, Pink and Red & black."
+            ]
+          ]
+        },
+        "es-ES": {
+          "new": [
+            [
+              "Crafter Collection.",
+              "Elige equipos y mira la receta completa hasta los materiales base, con cuánto falta de cada uno y el orden de fabricación."
+            ],
+            [
+              "Filtros por clase, nivel, parte y calidad.",
+              "Búsqueda por nombre o ID, con el tooltip del objeto igual al del juego."
+            ],
+            [
+              "Ya lo tengo o lo voy a comprar.",
+              "Indica lo que tienes, incluso objetos intermedios, o marca un objeto para comprar o farmear: su árbol sale de la cuenta."
+            ],
+            [
+              "Funciona sin el juego instalado.",
+              "Objetos, recetas e iconos vienen incluidos y se actualizan solos cuando el juego cambia. Textos en portugués, inglés, español y francés."
+            ],
+            [
+              "Temas.",
+              "Oscuro, Claro, Violeta, Rosa y Rojo y negro."
+            ]
+          ]
+        },
+        "fr-FR": {
+          "new": [
+            [
+              "Crafter Collection.",
+              "Choisissez des équipements et voyez la recette complète jusqu'aux matériaux de base, avec ce qui manque et l'ordre de fabrication."
+            ],
+            [
+              "Filtres par classe, niveau, emplacement et qualité.",
+              "Recherche par nom ou ID, avec une infobulle d'objet comme dans le jeu."
+            ],
+            [
+              "Je l'ai déjà ou je vais l'acheter.",
+              "Indiquez ce que vous possédez, même des objets intermédiaires, ou marquez un objet à acheter ou farmer : son arbre sort du calcul."
+            ],
+            [
+              "Fonctionne sans le jeu installé.",
+              "Objets, recettes et icônes sont inclus et se mettent à jour tout seuls quand le jeu change. Textes en portugais, anglais, espagnol et français."
+            ],
+            [
+              "Thèmes.",
+              "Sombre, Clair, Violet, Rose et Rouge et noir."
+            ]
+          ]
+        }
+      }
+    }
+  ]
 }

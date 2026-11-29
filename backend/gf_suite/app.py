@@ -38,15 +38,36 @@ def _setup_logging() -> None:
     )
 
 
+def _self_check() -> int:
+    """Sem janela: monta a ponte com todas as ferramentas e lê o pacote de dados e a interface."""
+    from .bridge import Bridge
+    from .services import Services
+
+    try:
+        bridge = Bridge(Services(offline=True))
+        status = bridge.invoke("game", "status")
+        catalog = bridge.invoke("craft", "catalog", [{}])
+        ok = status["ok"] and status["data"]["ready"] and catalog["ok"] and catalog["data"]["total"] > 0
+        ok = ok and (paths.WEB_DIST / "index.html").is_file()
+    except Exception:  # noqa: BLE001
+        logging.exception("--check falhou")
+        return 1
+    logging.info("--check %s", "ok" if ok else "falhou")
+    return 0 if ok else 1
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="gf-suite", description=APP_NAME)
     parser.add_argument("--dev", action="store_true")
     parser.add_argument("--offline", action="store_true")
     parser.add_argument("--pack", type=Path)
     parser.add_argument("--version", action="version", version=__version__)
+    parser.add_argument("--check", action="store_true", help="monta a ponte e lê os dados, sem janela (teste do build)")
     args = parser.parse_args(argv)
 
     _setup_logging()
+    if args.check:
+        return _self_check()
     import webview
 
     from .bridge import Bridge

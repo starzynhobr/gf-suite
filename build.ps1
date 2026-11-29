@@ -36,8 +36,12 @@ try {
     & $python -m PyInstaller --noconfirm --clean --onedir --windowed --name GF-Suite --icon "$package\assets\app-icon.ico" `
         --add-data "$package\assets;gf_suite\assets" --add-data "$package\web_dist;gf_suite\web_dist" `
         --collect-all webview --collect-all clr_loader --collect-all pythonnet --hidden-import clr `
+        --collect-submodules gf_suite `
         --distpath dist --workpath build --specpath build packaging\launcher.py
     if ($LASTEXITCODE) { throw "PyInstaller falhou" }
+    # O executável empacotado precisa montar a ponte e ler o pacote de dados (pega módulo esquecido no build).
+    $check = Start-Process -FilePath "dist\GF-Suite\GF-Suite.exe" -ArgumentList "--check" -Wait -PassThru -NoNewWindow
+    if ($check.ExitCode -ne 0) { throw "O executável empacotado falhou no --check (código $($check.ExitCode))." }
 
     $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
     if (-not (Test-Path -LiteralPath $iscc)) { throw "Inno Setup não encontrado. O app está pronto em dist\GF-Suite." }
