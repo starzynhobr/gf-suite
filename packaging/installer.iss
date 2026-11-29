@@ -14,6 +14,7 @@ OutputBaseFilename=GF-Suite-Setup-{#AppVersion}
 Compression=lzma
 SolidCompression=yes
 WizardStyle=modern
+SetupIconFile=..\backend\gf_suite\assets\app-icon.ico
 UninstallDisplayIcon={app}\{#AppExeName}
 ; Atualização automática: fecha a suíte se estiver aberta; quem reabre é o [Run].
 CloseApplications=force

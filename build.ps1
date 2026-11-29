@@ -33,7 +33,7 @@ try {
         & $npm.Source run build; if ($LASTEXITCODE) { throw "Build da interface falhou" }
     } finally { Pop-Location }
 
-    & $python -m PyInstaller --noconfirm --clean --onedir --windowed --name GF-Suite `
+    & $python -m PyInstaller --noconfirm --clean --onedir --windowed --name GF-Suite --icon "$package\assets\app-icon.ico" `
         --add-data "$package\assets;gf_suite\assets" --add-data "$package\web_dist;gf_suite\web_dist" `
         --collect-all webview --collect-all clr_loader --collect-all pythonnet --hidden-import clr `
         --distpath dist --workpath build --specpath build packaging\launcher.py
